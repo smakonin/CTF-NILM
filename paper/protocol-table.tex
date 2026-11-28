@@ -1,0 +1,15 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{Commissioning and evaluation protocols for the original energy results. Counts give scored loads and, in parentheses, sites. Coverage is the range across scored loads of matched time divided by calendar time on the released records. Dates are local.}\label{tab:protocol}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{.17\linewidth}p{.29\linewidth}p{.30\linewidth}p{.17\linewidth}@{}}
+\toprule Dataset and scope & Commissioning; evaluation & Aggregate inputs and replay cadence & Benchmark; coverage \\ \midrule
+ENERTALK 54 (16 homes) & First held-out allocation. Three setup days, then 14 frozen days/home; evaluation dates span Sep 2016--Apr 2017. & Native 15 Hz; load-specific edge trackers, active and, where used, reactive power. Score on supported 1 s intervals. & Setup mean; 18.3--98.9\% \\[3pt]
+R1Hz 18 (1 home) & Sep 13--15, 2017; Sep 16, 2017--Oct 9, 2019. & Active and reactive, 1 Hz; marked or missing readings excluded. & Setup mean; 99.8\% \\[3pt]
+AMPds2 18 (1 home) & Apr 1--7, 2012; Apr 8, 2012--Mar 31, 2014. & MHE active and reactive, native 1 min. Paired readings on released grid. & Weekday/hour; 100\% \\[3pt]
+RAE 35 (2 homes) & Seven local days/home; 84 and 52 evaluation dates in 2016 and 2017. & Active and reactive, one instantaneous reading per minute from 1 Hz; paired circuit legs combined. & Weekday/hour; 75.3--98.7\% \\[3pt]
+REFIT 177 (20 homes) & Seven local days/home; 384--640 evaluation dates/home, Sep 2013--Jul 2015. & Active only; first reading within 12 s of each minute on the cleaned release. Three unused slots excluded. & Weekday/hour; 74.4--93.4\% \\[3pt]
+COMBED 5 (1 building) & Jun 3--9, 2014; Jun 10--30, 2014. & Academic Block mains, active only, native 30 s; four air-handling units and lift circuit. & Weekday/hour; 99.94--99.95\% \\[3pt]
+IMDELD 8 (1 plant) & Feb 20--26, 2018; Feb 27--Apr 3, 2018. & Transformer active and reactive, 1 Hz; measured phase, common valid seconds. & Weekday/hour; 18.1--18.3\% \\[3pt]
+HIPE 10 (1 plant) & Oct 1--7, 2017; Oct 8--Dec 31, 2017. & Main terminal active and reactive; median feeder spacing 5.48 s. Integrate matched intervals with gaps at most 7.5 s. & Weekday/hour; 98.9--100.0\% \\
+\bottomrule\end{tabular}
+\end{table}

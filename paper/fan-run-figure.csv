@@ -1,0 +1,27 @@
+fan,local_start,duration_s,method,from_s,until_s,state
+exhaustfan-I,2018-03-26 22:12:12,2713,Meter,-60,0,0
+exhaustfan-I,2018-03-26 22:12:12,2713,Meter,0,2713,1
+exhaustfan-I,2018-03-26 22:12:12,2713,Meter,2713,2774,0
+exhaustfan-I,2018-03-26 22:12:12,2713,CTF-NILM,-60,5,0
+exhaustfan-I,2018-03-26 22:12:12,2713,CTF-NILM,5,2774,1
+exhaustfan-I,2018-03-26 22:12:12,2713,Shift benchmark,-60,2774,1
+exhaustfan-I,2018-03-26 22:12:12,2713,Hart85,-60,2774,0
+exhaustfan-II,2018-03-27 08:48:34,73,Meter,-60,0,0
+exhaustfan-II,2018-03-27 08:48:34,73,Meter,0,73,1
+exhaustfan-II,2018-03-27 08:48:34,73,Meter,73,134,0
+exhaustfan-II,2018-03-27 08:48:34,73,CTF-NILM,-60,134,1
+exhaustfan-II,2018-03-27 08:48:34,73,Shift benchmark,-60,134,1
+exhaustfan-II,2018-03-27 08:48:34,73,Hart85,-60,134,0
+exhaustfan-II,2018-03-29 22:16:26,614,Meter,-60,0,0
+exhaustfan-II,2018-03-29 22:16:26,614,Meter,0,614,1
+exhaustfan-II,2018-03-29 22:16:26,614,Meter,614,675,0
+exhaustfan-II,2018-03-29 22:16:26,614,CTF-NILM,-60,675,0
+exhaustfan-II,2018-03-29 22:16:26,614,Shift benchmark,-60,675,1
+exhaustfan-II,2018-03-29 22:16:26,614,Hart85,-60,675,0
+exhaustfan-I,2018-03-29 22:16:50,590,Meter,-60,0,0
+exhaustfan-I,2018-03-29 22:16:50,590,Meter,0,590,1
+exhaustfan-I,2018-03-29 22:16:50,590,Meter,590,651,0
+exhaustfan-I,2018-03-29 22:16:50,590,CTF-NILM,-60,0,0
+exhaustfan-I,2018-03-29 22:16:50,590,CTF-NILM,0,651,1
+exhaustfan-I,2018-03-29 22:16:50,590,Shift benchmark,-60,651,1
+exhaustfan-I,2018-03-29 22:16:50,590,Hart85,-60,651,0

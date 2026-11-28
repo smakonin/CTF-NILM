@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the CTF-NILM software version used in your analysis."
+title: "CTF-NILM"
+authors:
+  - family-names: Makonin
+    given-names: Stephen
+    orcid: "https://orcid.org/0000-0002-7818-8301"
+license: GPL-3.0-only
+repository-code: "https://github.com/smakonin/CTF-NILM"

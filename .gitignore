@@ -1,0 +1,11 @@
+__pycache__/
+*.npz
+.venv/
+imdeld/factory_daily.csv
+industrial-paired/*.csv
+r1hz-full/daily.csv
+paper/*-rows.tex
+paper/site-sensitivity.csv
+paper/energy-figure.tex
+paper/fan-daily.pdf
+paper/fan-runs.pdf

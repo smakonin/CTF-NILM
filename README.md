@@ -38,6 +38,12 @@ ENERTALK reads native timestamped active and reactive power from the ZIP/Parquet
 
 After running both industrial datasets, `python industrial-paired/report.py` generates the plant summaries. HIPE preparation caches arrays beside its script. Use a fresh checkout when changing the source archive. The verification command checks every daily load/date key and numerical column against the archived reference (absolute and relative tolerance of 0.000001). A successful script exit during estimation alone does not establish numerical agreement.
 
+## LILACD laboratory event test
+
+The supplementary LILACD test fits the edge classifiers on isolated-load recordings and checks appliance names and transition times in 13 two-load recordings. The eight field datasets supply all daily kWh results. The frozen LILACD test matched 9 of 26 starts and 2 of 26 shutoffs. It produced one false start and zero false shutoffs.
+
+The [LILACD instructions](lilacd/README.txt) cover archive extraction, event scoring, and regeneration of the event table and vector timeline. The repository includes the frozen manifest and ledger. The scoring check regenerated both from the 128 archived recordings at the 100 ms active-power input stage. A raw-extraction check reproduced one recording from each archive block.
+
 ## Rebuilding the paper outputs
 
 Use the plotting dependencies in `paper/requirements.txt` and install Times New Roman for the manuscript typography. From `paper/`, run `python site-sensitivity.py`, `python build-tables.py`, and `python render-figures.py`. These scripts read the supplied derived results and produce three numerical table fragments, a paired-load TikZ figure, and two vector fan figures. The protocol table is authored LaTeX. The input release register gives the citations for all eight datasets.

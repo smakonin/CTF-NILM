@@ -1,0 +1,129 @@
+source,split,appliances,included
+single_measurements/2016-09-21T08-21-18 VLT5000 im Leerlauf und FI_6.tdms,single,vlt5000 mit imb3 und ie2,True
+single_measurements/2016-07-25T08-41-45 SE2662-3P_4.tdms,single,se 2662-3p,True
+single_measurements/2016-08-01T10-24-15 beautixx silent ION Stufe 2 Geblaese Stufe 1 Temperatur_6.tdms,single,beautixx silent ion,True
+single_measurements/2016-04-26T07-53-55 beautixx silent ION Stufe 1 Geblaese Stufe 1 Temperatur mit Relais geschaltet.tdms,single,beautixx silent ion,True
+single_measurements/2016-09-08T09-46-51 IMB3 und IE2 Last 4140W_5.tdms,single,imb3 und ie2,True
+single_measurements/2016-09-08T08-53-33 IMB3 und IE2 Last 2070W_6.tdms,single,imb3 und ie2,True
+single_measurements/2016-10-05T10-44-50 VLT5000 bei 10 sec an Last 30 bis 80 sec ohne FI_6.tdms,single,vlt5000 mit imb3 und ie2,True
+single_measurements/2016-07-25T09-18-48 Luefter_5.tdms,single,lüfter,True
+single_measurements/2016-07-27T07-11-11 Widerstand 13A_2.tdms,single,widerstand,True
+single_measurements/2016-03-22T10-33-36 Blitz-Wasserkocher mit Relais geschaltet.tdms,single,blitz-wasserkocher,False
+single_measurements/2016-04-05T11-58-02 IMB3 und IE2 Last 690 W.tdms,single,imb3 und ie2,True
+single_measurements/2016-07-27T07-59-35 2 Lumilux_2.tdms,single,2 lumilux,True
+single_measurements/2016-09-08T09-25-13 IMB3 und IE2 Last 3450W_4.tdms,single,imb3 und ie2,True
+single_measurements/2016-07-26T07-22-23 Widerstand 9A_3.tdms,single,widerstand,True
+single_measurements/2016-10-05T07-57-29 VLT5000 im Leerlauf und ohne FI_5.tdms,single,vlt5000 mit imb3 und ie2,True
+single_measurements/2016-07-26T07-11-53 Widerstand 8A_3.tdms,single,widerstand,True
+single_measurements/2016-04-06T08-43-11 IMB3 und IE2 Last 2760 W.tdms,single,imb3 und ie2,True
+single_measurements/2016-08-02T09-48-46 RC106 Stufe 5_3.tdms,single,rc106,True
+single_measurements/2016-04-28T09-17-22 RC106 Stufe 2 15 Minuten mit Relais geschaltet.tdms,single,rc106,True
+single_measurements/2016-07-26T07-02-45 Widerstand 7A_2.tdms,single,widerstand,True
+single_measurements/2016-08-01T08-50-38 beautixx silent ION Stufe 2 Geblaese Stufe 3 Temperatur_3.tdms,single,beautixx silent ion,True
+single_measurements/2016-07-25T09-23-50 F69B-4_2.tdms,single,f69b-4,True
+single_measurements/2016-07-27T08-23-36 series 300 plus_3.tdms,single,series 300 plus,False
+single_measurements/2016-07-25T08-43-40 SE2662-3P_6.tdms,single,se 2662-3p,True
+single_measurements/2016-08-01T10-16-32 beautixx silent ION Stufe 2 Geblaese Stufe 1 Temperatur_3.tdms,single,beautixx silent ion,True
+single_measurements/2016-09-08T08-18-45 IMB3 und IE2 Last 690W_3.tdms,single,imb3 und ie2,True
+single_measurements/2016-09-08T09-26-40 IMB3 und IE2 Last 3450W_5.tdms,single,imb3 und ie2,True
+single_measurements/2016-09-08T08-22-38 IMB3 und IE2 Last 690W_6.tdms,single,imb3 und ie2,True
+single_measurements/2016-07-25T08-24-49 Nistra Motor NE100L-4_2.tdms,single,nistra motor ne100l-4,False
+single_measurements/2016-08-02T07-08-29 RC106 Stufe 1_2.tdms,single,rc106,True
+single_measurements/2016-04-28T11-43-21 VLT5000 mit Last und ohne FI mit Relais geschaltet.tdms,single,vlt5000 mit imb3 und ie2,True
+single_measurements/2016-03-21T10-41-11 Widerstand_9A mit Relais geschaltet.tdms,single,widerstand,True
+single_measurements/2016-07-25T09-31-01 F69B-4_6.tdms,single,f69b-4,True
+single_measurements/2016-09-08T09-48-20 IMB3 und IE2 Last 4140W_6.tdms,single,imb3 und ie2,True
+single_measurements/2016-08-02T07-49-30 RC106 Stufe 2_3.tdms,single,rc106,True
+"single_measurements/2016-07-26T07-50-13 Widerstand 11,5A_2.tdms",single,widerstand,True
+single_measurements/2016-09-08T08-30-29 IMB3 und IE2 Last 1380W_4.tdms,single,imb3 und ie2,True
+single_measurements/2016-07-26T06-54-53 Widerstand 6A_4.tdms,single,widerstand,True
+single_measurements/2016-08-01T10-22-01 beautixx silent ION Stufe 2 Geblaese Stufe 1 Temperatur_5.tdms,single,beautixx silent ion,True
+single_measurements/2016-03-22T08-56-50 2 Lumilux warmer Zustand mit Relais geschaltet.tdms,single,2 lumilux,True
+single_measurements/2016-03-21T07-23-15 Widerstand_1A mit Relais geschaltet.tdms,single,widerstand,True
+single_measurements/2016-09-08T09-28-14 IMB3 und IE2 Last 3450W_6.tdms,single,imb3 und ie2,True
+single_measurements/2016-10-05T11-40-31 VLT5000 bei 10 sec an Leerlauf 30 bis 80 sec mit FI_6.tdms,single,vlt5000 mit imb3 und ie2,True
+single_measurements/2016-07-26T07-48-37 Widerstand 11A_6.tdms,single,widerstand,True
+single_measurements/2016-08-02T08-31-37 RC106 Stufe 3_5.tdms,single,rc106,True
+single_measurements/2016-07-26T07-58-24 Widerstand 12A_5.tdms,single,widerstand,True
+single_measurements/2016-08-02T07-14-19 RC106 Stufe 1_3.tdms,single,rc106,True
+single_measurements/2016-04-06T09-24-16 IMB3 und IE2 Lasst 4830 W.tdms,single,imb3 und ie2,True
+single_measurements/2016-07-25T09-56-46 Widerstand 1A_5.tdms,single,widerstand,True
+single_measurements/2016-04-27T11-44-56 RC106 Stufe 3 15 Minuten mit Relais geschaltet.tdms,single,rc106,True
+single_measurements/2016-07-27T07-41-08 Widerstand 16A_6.tdms,single,widerstand,True
+single_measurements/2016-08-02T10-06-53 RC106 Stufe 5_5.tdms,single,rc106,True
+single_measurements/2016-04-05T11-52-38 IMB3 und IE2 Leerlauf.tdms,single,imb3 und ie2,True
+single_measurements/2016-12-15T08-03-28 GBM 10RE_2.tdms,single,gbm 10re,False
+single_measurements/2016-07-27T08-15-09 Halogen Reflektorlampe_2.tdms,single,halogen reflektorlampe,False
+single_measurements/2016-07-27T07-37-18 Widerstand 16A_3.tdms,single,widerstand,True
+single_measurements/2016-07-27T07-36-20 Widerstand 16A_2.tdms,single,widerstand,True
+single_measurements/2016-07-27T08-11-36 Krypton Gluehlampe_5.tdms,single,krypton glühlampe,True
+single_measurements/2016-10-05T11-35-00 VLT5000 bei 10 sec an Leerlauf 30 bis 80 sec mit FI_4.tdms,single,vlt5000 mit imb3 und ie2,True
+single_measurements/2016-08-01T08-49-36 beautixx silent ION Stufe 2 Geblaese Stufe 3 Temperatur_2.tdms,single,beautixx silent ion,True
+single_measurements/2016-07-25T09-15-45 Luefter_2.tdms,single,lüfter,True
+single_measurements/2016-07-27T08-09-37 Krypton Gluehlampe_4.tdms,single,krypton glühlampe,True
+single_measurements/2016-07-25T09-16-47 Luefter_3.tdms,single,lüfter,True
+single_measurements/2016-07-27T07-17-14 Widerstand 13A_6.tdms,single,widerstand,True
+single_measurements/2016-09-08T08-40-34 IMB3 und IE2 Last 2070W_2.tdms,single,imb3 und ie2,True
+single_measurements/2016-08-01T08-30-42 beautixx silent ION Stufe 1 Geblaese Stufe 2 Temperatur_6.tdms,single,beautixx silent ion,True
+single_measurements/2016-09-08T08-42-01 IMB3 und IE2 Last 2070W_3.tdms,single,imb3 und ie2,True
+single_measurements/2016-10-05T07-47-30 VLT5000 im Leerlauf und ohne FI_3.tdms,single,vlt5000 mit imb3 und ie2,True
+single_measurements/2016-07-25T12-05-58 Widerstand 5A_6.tdms,single,widerstand,True
+single_measurements/2016-08-01T08-59-08 beautixx silent ION Stufe 2 Geblaese Stufe 3 Temperatur_5.tdms,single,beautixx silent ion,True
+single_measurements/2016-09-08T09-54-27 IMB3 und IE2 Last 4830W_3.tdms,single,imb3 und ie2,True
+single_measurements/2016-07-26T07-56-31 Widerstand 12A_3.tdms,single,widerstand,True
+single_measurements/2016-07-25T08-53-43 DM-5SL71_4-2_6.tdms,single,dm-5sl71/4-2,False
+single_measurements/2016-08-02T08-10-30 RC106 Stufe 2_6.tdms,single,rc106,True
+single_measurements/2016-10-05T07-59-35 VLT5000 im Leerlauf und ohne FI_6.tdms,single,vlt5000 mit imb3 und ie2,True
+single_measurements/2016-08-03T07-54-32 ergomaxx professional Stufe 3_2.tdms,single,ergomaxx professional,False
+single_measurements/2016-07-27T08-08-38 Krypton Gluehlampe_3.tdms,single,krypton glühlampe,True
+single_measurements/2016-09-06T10-10-04 RT33 von ca. 200 bis 220 sec. geoeffnet_6.tdms,single,rt33,False
+single_measurements/2016-09-08T10-07-56 IMB3 und IE2 Last 5520W_5.tdms,single,imb3 und ie2,True
+single_measurements/2016-10-05T10-30-59 VLT5000 bei 10 sec an Last 30 bis 80 sec ohne FI_3.tdms,single,vlt5000 mit imb3 und ie2,True
+double_measurements/2016-09-15T07-23-08 IE2 IMB3 Leerlauf und RC106 Stufe 5 1 als erstes ein und 2 als erstes aus.tdms,double,imb3 und ie2; rc106,True
+double_measurements/2016-06-21T11-41-24 SE 2662-3P und Blitzwasserkocher 1 als erstes ein und 1 als erstes aus.tdms,double,blitz-wasserkocher; se 2662-3p,False
+double_measurements/2016-07-14T11-19-16 Krypton Gluehlampe und Halogen Reflektorlampe 2 als erstes ein und 1 als erstes aus.tdms,double,halogen reflektorlampe; krypton glühlampe,False
+double_measurements/2016-07-18T08-45-42 2 Lumilux und series 300 plus gleichzeitig ein und gleichzeitig aus.tdms,double,2 lumilux; series 300 plus,False
+"double_measurements/2016-09-15T07-35-55 IE2 IMB3 Last 5,52kW und RC106 Stufe 5 1 als erstes ein und 2 als erstes aus.tdms",double,imb3 und ie2; rc106,True
+double_measurements/2016-07-12T08-19-26 F69B-4 und Blitz-Wasserkocher 2 als erstes ein und 2 als erstes aus.tdms,double,blitz-wasserkocher; f69b-4,False
+double_measurements/2016-09-13T08-46-31 Widerstand 8A und IE2 IMB3 Leerlauf gleichzeitig ein und gleichzeitig aus.tdms,double,imb3 und ie2; widerstand,True
+double_measurements/2016-07-18T10-59-51 RC106 Stufe 5 und 2 Lumilux 1 als erstes ein und 2 als erstes aus.tdms,double,2 lumilux; rc106,True
+double_measurements/2016-06-16T08-35-39 Nistra Motor und GBM 10RE 2 als erstes ein und 1 als erstes aus.tdms,double,gbm 10re; nistra motor ne100l-4,False
+double_measurements/2016-07-14T11-49-35 series 300 plus und Krypton Gluehlampe 1 als erstes ein und 1 als erstes aus.tdms,double,krypton glühlampe; series 300 plus,False
+double_measurements/2016-06-30T09-18-59 DM-5SL71_4-2 und F69B-4 1 als erstes ein und 2 als erstes aus.tdms,double,dm-5sl71/4-2; f69b-4,False
+double_measurements/2016-06-16T11-44-20 SE 2662-3P und Luefter 1 als erstes ein und 2 als erstes aus.tdms,double,lüfter; se 2662-3p,True
+"double_measurements/2016-09-13T10-05-43 Luefter und IE2 IMB3 Last 5,52kW 1 als erstes ein und 1 als erstes aus.tdms",double,imb3 und ie2; lüfter,True
+double_measurements/2016-07-05T08-42-17 Widerstand und Halogen Reflektorlampe 1 als erstes ein und 2 als erstes aus.tdms,double,halogen reflektorlampe; widerstand,False
+double_measurements/2016-07-19T11-14-32 Blitz-Wasserkocher und 2 Lumilux 2 als erstes ein und 2 als erstes aus.tdms,double,2 lumilux; blitz-wasserkocher,False
+double_measurements/2016-08-31T09-04-08 ergomaxx professional Stufe 2 und Krypton Gluehlampe 2 als erstes ein und 1 als erstes aus.tdms,double,ergomaxx professional; krypton glühlampe,False
+double_measurements/2016-09-05T10-22-07 ergomaxx professional Stufe 2 und RT33 2 als erstes ein und 2 als erstes aus.tdms,double,ergomaxx professional; rt33,False
+double_measurements/2016-08-31T10-01-19 SE 2662-3P und ergomaxx professional Stufe 2 2 als erstes ein und 1 als erstes aus.tdms,double,ergomaxx professional; se 2662-3p,False
+double_measurements/2016-07-19T08-34-42 Blitz-Wasserkocher und RC106 Stufe 5 gleichzeitig ein und gleichzeitig aus.tdms,double,blitz-wasserkocher; rc106,False
+double_measurements/2016-06-07T07-30-25 Nistra Motor und F69B-4 2 als erstes ein und 2 als erstes aus.tdms,double,f69b-4; nistra motor ne100l-4,False
+double_measurements/2016-07-18T11-55-45 RC106 Stufe 5 und series 300 plus 2 als erstes ein und 2 als erstes aus.tdms,double,rc106; series 300 plus,False
+double_measurements/2016-07-12T09-50-24 F69B-4 und Halogen Reflektorlampe 1 als erstes ein und 2 als erstes aus.tdms,double,f69b-4; halogen reflektorlampe,False
+double_measurements/2016-05-31T09-25-04 Nistra Motor und Luefter 2 als erstes ein und 1 als erstes aus.tdms,double,lüfter; nistra motor ne100l-4,False
+double_measurements/2016-07-13T07-32-43 RT33 und Halogen Reflektorlampe 2 als erstes ein und 2 als erstes aus.tdms,double,halogen reflektorlampe; rt33,False
+"double_measurements/2016-09-20T09-49-47 IMB3 IE2 Last 5,52kW und GBM 10RE 2 als erstes ein und 2 als erstes aus.tdms",double,gbm 10re; imb3 und ie2,False
+double_measurements/2016-09-13T11-16-31 DM-5SL71_4-2 und IE2 IMB3 Leerlauf 1 als erstes ein und 1 als erstes aus.tdms,double,dm-5sl71/4-2; imb3 und ie2,False
+double_measurements/2016-07-18T11-11-51 RC106 Stufe 5 und Halogen Reflektorlampe 1 als erstes ein und 1 als erstes aus.tdms,double,halogen reflektorlampe; rc106,False
+double_measurements/2016-07-20T08-50-20 Blitz-Wasserkocher und GBM 10 RE 2 als erstes ein und 1 als erstes aus.tdms,double,blitz-wasserkocher; gbm 10re,False
+"double_measurements/2016-09-14T11-05-39 IE2 IMB3 Last 5,52kW und Halogen Reflektorlampe 1 als erstes ein und 2 als erstes aus.tdms",double,halogen reflektorlampe; imb3 und ie2,False
+double_measurements/2016-07-20T08-30-05 Blitz-Wasserkocher und GBM 10 RE 1 als erstes ein und 2 als erstes aus.tdms,double,blitz-wasserkocher; gbm 10re,False
+double_measurements/2016-06-15T10-59-43 Nistra Motor und Widerstand 1A 2 als erstes ein und 1 als erstes aus.tdms,double,nistra motor ne100l-4; widerstand,False
+double_measurements/2016-06-28T09-28-46 DM-5SL71_4-2 und beautixx silent ION 2 als erstes ein und 1 als erstes aus.tdms,double,beautixx silent ion; dm-5sl71/4-2,False
+double_measurements/2016-07-12T10-04-16 F69B-4 und Krytpon Gluehlampe 2 als erstes ein und 1 als erste aus.tdms,double,f69b-4; krypton glühlampe,True
+double_measurements/2016-09-13T09-19-53 Luefter und IE2 IMB3 Leerlauf 2 als erstes ein und 2 als erstes aus.tdms,double,imb3 und ie2; lüfter,True
+double_measurements/2016-07-20T11-11-27 GBM 10 RE und 2 Lumilux 1 als erstes ein und 2 als erstes aus.tdms,double,2 lumilux; gbm 10re,False
+double_measurements/2016-06-14T09-07-42 Nistra Motor und Widerstand 1A gleichzeitig ein und gleichzeitig aus.tdms,double,nistra motor ne100l-4; widerstand,False
+double_measurements/2016-07-18T10-51-20 RC106 Stufe 5 und 2 Lumilux 1 als erstes ein und 1 als erstes aus.tdms,double,2 lumilux; rc106,True
+double_measurements/2016-07-12T07-36-16 Luefter und series 300 plus 1 als erstes ein und 1 als erstes aus.tdms,double,lüfter; series 300 plus,False
+double_measurements/2016-06-30T10-41-07 DM-5SL71_4-2 und 2 Lumilux gleichzeitig ein und gleichzeitig aus.tdms,double,2 lumilux; dm-5sl71/4-2,False
+double_measurements/2016-09-14T08-45-19 IE2 IMB3 Leerlauf und series 300 plus 1 als erstes ein und 1 als erstes aus.tdms,double,imb3 und ie2; series 300 plus,False
+"double_measurements/2016-09-14T10-28-51 IE2 IMB3 Last 5,52kW und Krypton Gluehlampe gleichzeitig ein und gleichzeitig aus.tdms",double,imb3 und ie2; krypton glühlampe,True
+double_measurements/2016-06-30T08-28-37 DM-5SL71_4-2 und Widerstand 16A gleichzeitig ein und gleichzeitig aus.tdms,double,dm-5sl71/4-2; widerstand,False
+double_measurements/2016-07-14T11-30-50 series 300 plus und Halogen Reflektorlampe 1 als erstes ein und 2 als erstes aus.tdms,double,halogen reflektorlampe; series 300 plus,False
+double_measurements/2016-09-13T09-55-48 Luefter und IE2 IMB3 Leerlauf 1 als erstes ein und 1 als erstes aus.tdms,double,imb3 und ie2; lüfter,True
+double_measurements/2016-06-13T10-10-34 Nistra Motor und series 300 plus 1 als erstes ein und 2 als erstes aus.tdms,double,nistra motor ne100l-4; series 300 plus,False
+double_measurements/2016-06-30T10-31-27 DM-5SL71_4-2 und Halogen Reflektorlampe 1 als erstes ein und 1 als erstes aus.tdms,double,dm-5sl71/4-2; halogen reflektorlampe,False
+double_measurements/2016-09-15T07-24-50 IE2 IMB3 Leerlauf und RC106 Stufe 5 1 als erstes ein und 1 als erstes aus.tdms,double,imb3 und ie2; rc106,True
+double_measurements/2016-09-22T07-59-26 VLT5000_immer am Netz_mit IMB3 IE2 Leerlauf und RC106 Stufe 5 2 als erstes ein und 1 als erstes aus.tdms,double,rc106; vlt5000 mit imb3 und ie2,True

@@ -1,0 +1,54 @@
+recording,appliance,direction,outcome,reported_s,relay_s
+double_measurements/2016-09-15T07-23-08 IE2 IMB3 Leerlauf und RC106 Stufe 5 1 als erstes ein und 2 als erstes aus.tdms,imb3 und ie2,1,correct,10.2,10.0
+double_measurements/2016-09-15T07-23-08 IE2 IMB3 Leerlauf und RC106 Stufe 5 1 als erstes ein und 2 als erstes aus.tdms,rc106,1,missed,,15.0
+double_measurements/2016-09-15T07-23-08 IE2 IMB3 Leerlauf und RC106 Stufe 5 1 als erstes ein und 2 als erstes aus.tdms,rc106,-1,missed,,45.0
+double_measurements/2016-09-15T07-23-08 IE2 IMB3 Leerlauf und RC106 Stufe 5 1 als erstes ein und 2 als erstes aus.tdms,imb3 und ie2,-1,missed,,50.0
+"double_measurements/2016-09-15T07-35-55 IE2 IMB3 Last 5,52kW und RC106 Stufe 5 1 als erstes ein und 2 als erstes aus.tdms",imb3 und ie2,1,correct,10.2,10.0
+"double_measurements/2016-09-15T07-35-55 IE2 IMB3 Last 5,52kW und RC106 Stufe 5 1 als erstes ein und 2 als erstes aus.tdms",rc106,1,missed,,15.0
+"double_measurements/2016-09-15T07-35-55 IE2 IMB3 Last 5,52kW und RC106 Stufe 5 1 als erstes ein und 2 als erstes aus.tdms",rc106,-1,missed,,45.0
+"double_measurements/2016-09-15T07-35-55 IE2 IMB3 Last 5,52kW und RC106 Stufe 5 1 als erstes ein und 2 als erstes aus.tdms",imb3 und ie2,-1,missed,,50.0
+double_measurements/2016-09-13T08-46-31 Widerstand 8A und IE2 IMB3 Leerlauf gleichzeitig ein und gleichzeitig aus.tdms,imb3 und ie2,1,correct,10.2,10.0
+double_measurements/2016-09-13T08-46-31 Widerstand 8A und IE2 IMB3 Leerlauf gleichzeitig ein und gleichzeitig aus.tdms,imb3 und ie2,-1,correct,40.2,40.0
+double_measurements/2016-09-13T08-46-31 Widerstand 8A und IE2 IMB3 Leerlauf gleichzeitig ein und gleichzeitig aus.tdms,widerstand,1,missed,,10.0
+double_measurements/2016-09-13T08-46-31 Widerstand 8A und IE2 IMB3 Leerlauf gleichzeitig ein und gleichzeitig aus.tdms,widerstand,-1,missed,,40.0
+double_measurements/2016-07-18T10-59-51 RC106 Stufe 5 und 2 Lumilux 1 als erstes ein und 2 als erstes aus.tdms,rc106,1,correct,10.2,10.0
+double_measurements/2016-07-18T10-59-51 RC106 Stufe 5 und 2 Lumilux 1 als erstes ein und 2 als erstes aus.tdms,rc106,-1,correct,90.2,90.0
+double_measurements/2016-07-18T10-59-51 RC106 Stufe 5 und 2 Lumilux 1 als erstes ein und 2 als erstes aus.tdms,2 lumilux,1,missed,,20.0
+double_measurements/2016-07-18T10-59-51 RC106 Stufe 5 und 2 Lumilux 1 als erstes ein und 2 als erstes aus.tdms,2 lumilux,-1,missed,,80.0
+double_measurements/2016-06-16T11-44-20 SE 2662-3P und Luefter 1 als erstes ein und 2 als erstes aus.tdms,se 2662-3p,1,missed,,10.0
+double_measurements/2016-06-16T11-44-20 SE 2662-3P und Luefter 1 als erstes ein und 2 als erstes aus.tdms,lüfter,1,missed,,20.0
+double_measurements/2016-06-16T11-44-20 SE 2662-3P und Luefter 1 als erstes ein und 2 als erstes aus.tdms,lüfter,-1,missed,,50.0
+double_measurements/2016-06-16T11-44-20 SE 2662-3P und Luefter 1 als erstes ein und 2 als erstes aus.tdms,se 2662-3p,-1,missed,,60.0
+"double_measurements/2016-09-13T10-05-43 Luefter und IE2 IMB3 Last 5,52kW 1 als erstes ein und 1 als erstes aus.tdms",imb3 und ie2,1,correct,15.2,15.0
+"double_measurements/2016-09-13T10-05-43 Luefter und IE2 IMB3 Last 5,52kW 1 als erstes ein und 1 als erstes aus.tdms",lüfter,1,missed,,10.0
+"double_measurements/2016-09-13T10-05-43 Luefter und IE2 IMB3 Last 5,52kW 1 als erstes ein und 1 als erstes aus.tdms",lüfter,-1,missed,,40.0
+"double_measurements/2016-09-13T10-05-43 Luefter und IE2 IMB3 Last 5,52kW 1 als erstes ein und 1 als erstes aus.tdms",imb3 und ie2,-1,missed,,45.0
+double_measurements/2016-07-12T10-04-16 F69B-4 und Krytpon Gluehlampe 2 als erstes ein und 1 als erste aus.tdms,imb3 und ie2,1,false,20.2,
+double_measurements/2016-07-12T10-04-16 F69B-4 und Krytpon Gluehlampe 2 als erstes ein und 1 als erste aus.tdms,krypton glühlampe,1,missed,,10.0
+double_measurements/2016-07-12T10-04-16 F69B-4 und Krytpon Gluehlampe 2 als erstes ein und 1 als erste aus.tdms,f69b-4,1,missed,,20.0
+double_measurements/2016-07-12T10-04-16 F69B-4 und Krytpon Gluehlampe 2 als erstes ein und 1 als erste aus.tdms,f69b-4,-1,missed,,50.0
+double_measurements/2016-07-12T10-04-16 F69B-4 und Krytpon Gluehlampe 2 als erstes ein und 1 als erste aus.tdms,krypton glühlampe,-1,missed,,60.0
+double_measurements/2016-09-13T09-19-53 Luefter und IE2 IMB3 Leerlauf 2 als erstes ein und 2 als erstes aus.tdms,imb3 und ie2,1,correct,10.2,10.0
+double_measurements/2016-09-13T09-19-53 Luefter und IE2 IMB3 Leerlauf 2 als erstes ein und 2 als erstes aus.tdms,lüfter,1,missed,,15.0
+double_measurements/2016-09-13T09-19-53 Luefter und IE2 IMB3 Leerlauf 2 als erstes ein und 2 als erstes aus.tdms,imb3 und ie2,-1,missed,,40.0
+double_measurements/2016-09-13T09-19-53 Luefter und IE2 IMB3 Leerlauf 2 als erstes ein und 2 als erstes aus.tdms,lüfter,-1,missed,,45.0
+double_measurements/2016-07-18T10-51-20 RC106 Stufe 5 und 2 Lumilux 1 als erstes ein und 1 als erstes aus.tdms,rc106,1,missed,,10.0
+double_measurements/2016-07-18T10-51-20 RC106 Stufe 5 und 2 Lumilux 1 als erstes ein und 1 als erstes aus.tdms,2 lumilux,1,missed,,20.0
+double_measurements/2016-07-18T10-51-20 RC106 Stufe 5 und 2 Lumilux 1 als erstes ein und 1 als erstes aus.tdms,rc106,-1,missed,,70.0
+double_measurements/2016-07-18T10-51-20 RC106 Stufe 5 und 2 Lumilux 1 als erstes ein und 1 als erstes aus.tdms,2 lumilux,-1,missed,,80.0
+"double_measurements/2016-09-14T10-28-51 IE2 IMB3 Last 5,52kW und Krypton Gluehlampe gleichzeitig ein und gleichzeitig aus.tdms",imb3 und ie2,1,correct,10.2,10.0
+"double_measurements/2016-09-14T10-28-51 IE2 IMB3 Last 5,52kW und Krypton Gluehlampe gleichzeitig ein und gleichzeitig aus.tdms",krypton glühlampe,1,missed,,10.0
+"double_measurements/2016-09-14T10-28-51 IE2 IMB3 Last 5,52kW und Krypton Gluehlampe gleichzeitig ein und gleichzeitig aus.tdms",imb3 und ie2,-1,missed,,40.0
+"double_measurements/2016-09-14T10-28-51 IE2 IMB3 Last 5,52kW und Krypton Gluehlampe gleichzeitig ein und gleichzeitig aus.tdms",krypton glühlampe,-1,missed,,40.0
+double_measurements/2016-09-13T09-55-48 Luefter und IE2 IMB3 Leerlauf 1 als erstes ein und 1 als erstes aus.tdms,imb3 und ie2,1,correct,15.2,15.0
+double_measurements/2016-09-13T09-55-48 Luefter und IE2 IMB3 Leerlauf 1 als erstes ein und 1 als erstes aus.tdms,lüfter,1,missed,,10.0
+double_measurements/2016-09-13T09-55-48 Luefter und IE2 IMB3 Leerlauf 1 als erstes ein und 1 als erstes aus.tdms,lüfter,-1,missed,,40.0
+double_measurements/2016-09-13T09-55-48 Luefter und IE2 IMB3 Leerlauf 1 als erstes ein und 1 als erstes aus.tdms,imb3 und ie2,-1,missed,,45.0
+double_measurements/2016-09-15T07-24-50 IE2 IMB3 Leerlauf und RC106 Stufe 5 1 als erstes ein und 1 als erstes aus.tdms,imb3 und ie2,1,correct,10.2,10.0
+double_measurements/2016-09-15T07-24-50 IE2 IMB3 Leerlauf und RC106 Stufe 5 1 als erstes ein und 1 als erstes aus.tdms,rc106,1,missed,,15.0
+double_measurements/2016-09-15T07-24-50 IE2 IMB3 Leerlauf und RC106 Stufe 5 1 als erstes ein und 1 als erstes aus.tdms,imb3 und ie2,-1,missed,,40.0
+double_measurements/2016-09-15T07-24-50 IE2 IMB3 Leerlauf und RC106 Stufe 5 1 als erstes ein und 1 als erstes aus.tdms,rc106,-1,missed,,45.0
+double_measurements/2016-09-22T07-59-26 VLT5000_immer am Netz_mit IMB3 IE2 Leerlauf und RC106 Stufe 5 2 als erstes ein und 1 als erstes aus.tdms,rc106,1,missed,,10.0
+double_measurements/2016-09-22T07-59-26 VLT5000_immer am Netz_mit IMB3 IE2 Leerlauf und RC106 Stufe 5 2 als erstes ein und 1 als erstes aus.tdms,vlt5000 mit imb3 und ie2,1,missed,,15.0
+double_measurements/2016-09-22T07-59-26 VLT5000_immer am Netz_mit IMB3 IE2 Leerlauf und RC106 Stufe 5 2 als erstes ein und 1 als erstes aus.tdms,vlt5000 mit imb3 und ie2,-1,missed,,45.0
+double_measurements/2016-09-22T07-59-26 VLT5000_immer am Netz_mit IMB3 IE2 Leerlauf und RC106 Stufe 5 2 als erstes ein und 1 als erstes aus.tdms,rc106,-1,missed,,50.0

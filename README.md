@@ -42,7 +42,7 @@ After running both industrial datasets, `python industrial-paired/report.py` gen
 
 The supplementary LILACD test fits the edge classifiers on isolated-load recordings and checks appliance names and transition times in 13 two-load recordings. The eight field datasets supply all daily kWh results. The frozen LILACD test matched 9 of 26 starts and 2 of 26 shutoffs. It produced one false start and zero false shutoffs.
 
-The [LILACD instructions](lilacd/README.txt) cover archive extraction, event scoring, and regeneration of the event table and vector timeline. The repository includes the frozen manifest and ledger. The scoring check regenerated both from the 128 archived recordings at the 100 ms active-power input stage. A raw-extraction check reproduced one recording from each archive block.
+The [LILACD instructions](lilacd/README.txt) cover archive extraction, event scoring, and regeneration of the event table and vector timeline. Version 1.1.0 replays both frozen recording blocks directly from the source archive. All 128 extracted inputs matched the archived power series and relay labels. The [verification record](lilacd/verification.md) lists the archive size, environment and hashes for the reproduced manifest and event ledger.
 
 ## Rebuilding the paper outputs
 

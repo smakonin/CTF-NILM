@@ -21,3 +21,9 @@ supplied manifest.csv and events.csv as references. Compare the regenerated
 files to the supplied reference CSVs. The scoring uses 100 ms active power
 blocks. The last command generates the event table rows and vector TikZ
 timeline directly from the ledger.
+
+In a Git checkout, verify the frozen manifest and event ledger after scoring:
+
+  git diff --exit-code -- lilacd_transfer/manifest.csv lilacd_transfer/events.csv
+
+See verification.md for the reference hashes and event counts.

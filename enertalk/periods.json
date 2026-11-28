@@ -1,0 +1,138 @@
+{
+  "00": {
+    "start_ms": 1478358000000,
+    "meters": [
+      "01_TV",
+      "02_washing-machine",
+      "03_fridge",
+      "04_rice-cooker",
+      "05_fridge",
+      "06_water-purifier",
+      "07_microwave",
+      "08_kimchi-fridge"
+    ]
+  },
+  "01": {
+    "start_ms": 1475679600000,
+    "meters": [
+      "01_washing-machine",
+      "02_rice-cooker",
+      "03_kimchi-fridge",
+      "04_TV"
+    ]
+  },
+  "02": {
+    "start_ms": 1475679600000,
+    "meters": [
+      "01_fridge",
+      "02_rice-cooker",
+      "03_washing-machine",
+      "04_TV"
+    ]
+  },
+  "03": {
+    "start_ms": 1475679600000,
+    "meters": [
+      "01_kimchi-fridge",
+      "02_washing-machine"
+    ]
+  },
+  "05": {
+    "start_ms": 1473260400000,
+    "meters": [
+      "01_fridge",
+      "02_kimchi-fridge",
+      "03_washing-machine",
+      "04_rice-cooker",
+      "05_TV"
+    ]
+  },
+  "07": {
+    "start_ms": 1480950000000,
+    "meters": [
+      "01_kimchi-fridge",
+      "02_TV"
+    ]
+  },
+  "08": {
+    "start_ms": 1480950000000,
+    "meters": [
+      "01_kimchi-fridge",
+      "02_rice-cooker",
+      "03_washing-machine",
+      "04_TV"
+    ]
+  },
+  "09": {
+    "start_ms": 1475679600000,
+    "meters": [
+      "01_TV",
+      "02_microwave",
+      "03_fridge",
+      "04_rice-cooker"
+    ]
+  },
+  "11": {
+    "start_ms": 1491404400000,
+    "meters": [
+      "01_rice-cooker",
+      "02_TV"
+    ]
+  },
+  "13": {
+    "start_ms": 1478444400000,
+    "meters": [
+      "01_TV",
+      "02_rice-cooker",
+      "03_kimchi-fridge"
+    ]
+  },
+  "14": {
+    "start_ms": 1475679600000,
+    "meters": [
+      "01_fridge"
+    ]
+  },
+  "16": {
+    "start_ms": 1473087600000,
+    "meters": [
+      "01_fridge"
+    ]
+  },
+  "17": {
+    "start_ms": 1478530800000,
+    "meters": [
+      "01_TV",
+      "02_washing-machine",
+      "03_rice-cooker",
+      "04_fridge",
+      "05_kimchi-fridge"
+    ]
+  },
+  "18": {
+    "start_ms": 1473087600000,
+    "meters": [
+      "01_fridge",
+      "02_kimchi-fridge",
+      "03_TV",
+      "04_washing-machine"
+    ]
+  },
+  "20": {
+    "start_ms": 1488726000000,
+    "meters": [
+      "01_fridge",
+      "02_rice-cooker",
+      "03_kimchi-fridge"
+    ]
+  },
+  "21": {
+    "start_ms": 1480950000000,
+    "meters": [
+      "01_TV",
+      "02_kimchi-fridge",
+      "03_washing-machine",
+      "04_rice-cooker"
+    ]
+  }
+}

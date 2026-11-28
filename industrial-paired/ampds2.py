@@ -121,33 +121,34 @@ def score(z,ts,pw,model,d):
  y=pw[j]+(pw[j+1]-pw[j])*((a-ts[j])+(b-ts[j]))/(2*dt)
  bm=predict_shift_benchmark(model[-1],clock(a))
  return [w.sum(),w[av[i]].sum(),np.dot(w,y)/3.6e6,np.dot(w,pred[i])/3.6e6,np.dot(w,bm)/3.6e6,np.dot(w[~av[i]],y[~av[i]])/3.6e6]
-base=Path(os.environ.get('CTF_DATASETS', Path.home()/'ai/datasets'))/Path('AMPds.v2')
-data=pd.read_csv(base/'Electricity_P.csv')
-reactive=pd.read_csv(base/'Electricity_Q.csv',usecols=['UNIX_TS','MHE'])
-assert np.array_equal(data.UNIX_TS,reactive.UNIX_TS)
-t=data.UNIX_TS.to_numpy()*1000
-assert np.all(np.diff(t)==60000)
-p=data.MHE.to_numpy(float);q=reactive.MHE.to_numpy(float)
-dates=pd.date_range(clock(t[:1])[0],clock(t[-1:]+60000)[0],freq='D')
-bounds=dates.as_unit('ms').asi8
-def block(l,r):
- a,b=t.searchsorted([l,r]);return aggregate(t[a:b],p[a:b],q[a:b])
-setup=[block(l,r) for l,r in zip(bounds[:7],bounds[1:8])]
-test=block(bounds[7],bounds[-1]);first=t.searchsorted(bounds[7]);times=clock(test.t)
-offset=test.t.searchsorted(bounds[7:-1]);counts=np.diff(np.r_[offset,len(times)])
-assert np.array_equal(counts,np.diff(bounds[7:])/60000)
-rows=[]
-for load in data.columns[5:-1]:
- y=data[load].to_numpy(float);model=fit(setup,dict(t=t[:first],p=y[:first]))
- pred,av=replay(test,model)
- truth=y[first:];bm=predict_shift_benchmark(model[-1],times);ok=test.g & np.isfinite(truth)
- arr=np.column_stack([ok,ok&av,np.where(ok,truth,0)/60000,np.where(ok&av,pred,0)/60000,np.where(ok,bm,0)/60000])
- daily=np.add.reduceat(arr,offset,axis=0)
- for day,n,vals in zip(dates[7:-1],counts,daily):
-  rows.append([load,str(day.date()),n,*vals])
-df=pd.DataFrame(rows,columns=['load','date','calendar_min','matched_min','available_min','measured_kWh','tracker_kWh','benchmark_kWh'])
-df.to_csv(out/'ampds2_mhe_daily.csv',index=False)
-for arm in ['tracker','benchmark']:df[arm+'_abs_kWh']=abs(df[arm+'_kWh']-df.measured_kWh)
-g=df.groupby('load').sum(numeric_only=True);g['tracker_pct']=100*g.tracker_abs_kWh/g.measured_kWh;g['benchmark_pct']=100*g.benchmark_abs_kWh/g.measured_kWh;g['coverage_pct']=100*g.matched_min/g.calendar_min;g['availability_pct']=100*g.available_min/g.matched_min
-g.to_csv(out/'ampds2_mhe_results.csv')
-print(len(dates)-8,counts.sum(),g.iloc[:,-4:].round(2).to_string())
+if __name__ == "__main__":
+ base=Path(os.environ.get('CTF_DATASETS', Path.home()/'ai/datasets'))/Path('AMPds.v2')
+ data=pd.read_csv(base/'Electricity_P.csv')
+ reactive=pd.read_csv(base/'Electricity_Q.csv',usecols=['UNIX_TS','MHE'])
+ assert np.array_equal(data.UNIX_TS,reactive.UNIX_TS)
+ t=data.UNIX_TS.to_numpy()*1000
+ assert np.all(np.diff(t)==60000)
+ p=data.MHE.to_numpy(float);q=reactive.MHE.to_numpy(float)
+ dates=pd.date_range(clock(t[:1])[0],clock(t[-1:]+60000)[0],freq='D')
+ bounds=dates.as_unit('ms').asi8
+ def block(l,r):
+  a,b=t.searchsorted([l,r]);return aggregate(t[a:b],p[a:b],q[a:b])
+ setup=[block(l,r) for l,r in zip(bounds[:7],bounds[1:8])]
+ test=block(bounds[7],bounds[-1]);first=t.searchsorted(bounds[7]);times=clock(test.t)
+ offset=test.t.searchsorted(bounds[7:-1]);counts=np.diff(np.r_[offset,len(times)])
+ assert np.array_equal(counts,np.diff(bounds[7:])/60000)
+ rows=[]
+ for load in data.columns[5:-1]:
+  y=data[load].to_numpy(float);model=fit(setup,dict(t=t[:first],p=y[:first]))
+  pred,av=replay(test,model)
+  truth=y[first:];bm=predict_shift_benchmark(model[-1],times);ok=test.g & np.isfinite(truth)
+  arr=np.column_stack([ok,ok&av,np.where(ok,truth,0)/60000,np.where(ok&av,pred,0)/60000,np.where(ok,bm,0)/60000])
+  daily=np.add.reduceat(arr,offset,axis=0)
+  for day,n,vals in zip(dates[7:-1],counts,daily):
+   rows.append([load,str(day.date()),n,*vals])
+ df=pd.DataFrame(rows,columns=['load','date','calendar_min','matched_min','available_min','measured_kWh','tracker_kWh','benchmark_kWh'])
+ df.to_csv(out/'ampds2_mhe_daily.csv',index=False)
+ for arm in ['tracker','benchmark']:df[arm+'_abs_kWh']=abs(df[arm+'_kWh']-df.measured_kWh)
+ g=df.groupby('load').sum(numeric_only=True);g['tracker_pct']=100*g.tracker_abs_kWh/g.measured_kWh;g['benchmark_pct']=100*g.benchmark_abs_kWh/g.measured_kWh;g['coverage_pct']=100*g.matched_min/g.calendar_min;g['availability_pct']=100*g.available_min/g.matched_min
+ g.to_csv(out/'ampds2_mhe_results.csv')
+ print(len(dates)-8,counts.sum(),g.iloc[:,-4:].round(2).to_string())

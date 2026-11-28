@@ -1,6 +1,6 @@
 # CTF-NILM
 
-Continuous-time factorial non-intrusive load monitoring estimates named loads from an aggregate electricity meter. This repository accompanies *When Does Load Tracking Improve Daily Energy Estimates? Evidence from Eight Residential, Campus and Industrial NILM Datasets* by Stephen Makonin. It supplies tracker replays for five datasets and manuscript-level analysis for all eight.
+Continuous-time factorial non-intrusive load monitoring estimates named loads from an aggregate electricity meter. This repository accompanies *When Does Load Tracking Improve Daily Energy Estimates? Evidence from Eight Residential, Campus and Industrial NILM Datasets* by Stephen Makonin. It supplies raw-measurement tracker replays and manuscript-level analysis for all eight datasets.
 
 ## Reproduction scope
 
@@ -11,9 +11,9 @@ Continuous-time factorial non-intrusive load monitoring estimates named loads fr
 | COMBED | Included | 5 Academic Block loads × 21 evaluation dates, 105 daily rows |
 | AMPds2 | Included | 18 loads × 723 evaluation dates, 13,014 daily rows |
 | R1Hz | Included | 18 circuits × 754 evaluation dates, 13,572 daily rows |
-| ENERTALK | Derived results only | The frozen native 15 Hz per-home evaluation pipeline is outside this checkout. |
-| RAE | Derived results only | The two-home minute-selection and circuit-combination pipeline is outside this checkout. |
-| REFIT | Derived results only | The cleaned twenty-home minute-selection and scoring pipeline is outside this checkout. |
+| ENERTALK | Included | First frozen 16 evaluation homes, 56 meter channels × 14 dates, 784 rows including unavailable outputs |
+| RAE | Included | 2 homes, 35 circuit groups, 2,364 daily rows |
+| REFIT | Included | 20 homes, 180 recorded slots, 96,489 daily rows; the paper excludes three unused slots before scoring its 177 loads |
 
 For each included replay, all daily keys and numerical columns were checked against the archived scores. Use the pinned raw-replay environment. In a second environment (NumPy 2.5.4, pandas 3.1.0, scikit-learn 1.9.1), the number of loads passing the target was unchanged on IMDELD, HIPE and R1Hz, but some daily values differed. Use a separate environment for figure production.
 
@@ -30,6 +30,11 @@ Use Python 3.12 and install the numerical packages in `requirements.txt` in a de
 | R1Hz | `R1Hz/appliances.csv`, `R1Hz/power.csv`, `R1Hz/reactive.csv` (expanded CSVs with markers) | `python r1hz-full/replay.py`, `python verify.py R1Hz` |
 | COMBED | Extracted CSVs under `COMBED/iiitd/Academic Block/` | `python industrial-paired/combed.py`, `python verify.py COMBED` |
 | AMPds2 | `AMPds.v2/Electricity_P.csv`, `AMPds.v2/Electricity_Q.csv` | `python industrial-paired/ampds2.py`, `python verify.py AMPds2` |
+| ENERTALK | Original ZIPs in `ENERTALK/archives/enertalk-dataset-HH.zip` for the 16 homes in [periods.json](enertalk/periods.json) | `python enertalk/replay.py enertalk-output`, `python verify.py ENERTALK` |
+| RAE | Original `RAE/house{1,2}_power_blk*.csv` and corresponding `house{1,2}_subs_blk*.csv` | `bash industrial-paired/rae_prepare.sh`, `python industrial-paired/rae_refit.py RAE`, `python verify.py RAE` |
+| REFIT | Cleaned release extracted as `REFIT_cleaned/House_*.csv` | `python industrial-paired/rae_refit.py REFIT`, `python verify.py REFIT` |
+
+ENERTALK reads native timestamped active and reactive power from the ZIP/Parquet archives. Each frozen three-day commissioning period is followed by fourteen evaluation days. Use a new output directory for each replay. The verifier compares status, missing benchmark values and availability as well as energy. A channel with no matched commissioning evidence retains its evaluation rows and zero prediction. RAE preparation uses Bash, ripgrep (`rg`) and awk to derive the minute-aligned active and reactive feeder readings. REFIT uses the first observation within the first twelve seconds of a minute. Both report daily energy on matched observed time.
 
 After running both industrial datasets, `python industrial-paired/report.py` generates the plant summaries. HIPE preparation caches arrays beside its script. Use a fresh checkout when changing the source archive. The verification command checks every daily load/date key and numerical column against the archived reference (absolute and relative tolerance of 0.000001). A successful script exit during estimation alone does not establish numerical agreement.
 
